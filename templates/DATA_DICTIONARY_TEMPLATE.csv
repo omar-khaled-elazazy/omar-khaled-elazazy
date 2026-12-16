@@ -1,0 +1,4 @@
+column_name,data_type,description,example,source_table,quality_notes
+customer_id,string,Unique customer identifier,C-001,customers,No missing values expected
+order_date,date,Date when order was placed,2026-01-15,orders,Check date range
+sales_amount,decimal,Net sales value,1250.00,orders,Non-negative
