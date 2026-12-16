@@ -1,0 +1,28 @@
+# Secrets and configuration
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data extracts (keep only small anonymized samples)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pbix
+*.twb
+*.hyper
+
+# Keep examples explicitly
+!data/sample_*.csv
+!data/sample_*.xlsx
+
+# Operating-system files
+.DS_Store
+Thumbs.db
